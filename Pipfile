@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = "*"
+langchain = "*"
+langchain-google-genai = "*"
+pygithub = "*"
+python-dotenv = "*"
+pydantic = "*"
+httpx = "*"
+uvicorn = {extras = ["standard"], version = "*"}
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
